@@ -75,13 +75,10 @@ Cuenta con capacidad para liderar equipos, desarrollar líderes, analizar escena
 
 ## Contacto
 
-**Nombre:** [Tu nombre]
+**Nombre:** [Diana Yazmin Enriquez Zayas]
 
-**Correo:** [Tu correo electrónico]
+**Correo:** [zayas.yazmin@yahoo.com.mx]
 
-**LinkedIn:** [Tu perfil de LinkedIn]
-
-**GitHub:** [Tu perfil de GitHub]
 
 ---
 
