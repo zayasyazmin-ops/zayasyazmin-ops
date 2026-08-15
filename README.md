@@ -1,16 +1,16 @@
-## Hi there 👋
+# Proyecto de Exportación de Aguacate de México a Japón
 
-<!--
-**zayasyazmin-ops/zayasyazmin-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Descripción del proyecto
 
-Here are some ideas to get you started:
+Se elaboró un **proyecto de exportación de aguacate de México a Japón**, en el cual se analizaron los principales aspectos relacionados con la producción, comercialización y exportación de este producto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Temas abordados
+
+- **Historia del aguacate:** origen, evolución e importancia del aguacate mexicano.
+- **Cultivo:** características del cultivo, condiciones necesarias para su producción y principales zonas productoras de México.
+- **Proceso de exportación:** etapas necesarias para llevar el aguacate desde México hasta el mercado japonés, considerando aspectos logísticos y comerciales.
+- **Documentación oficial:** revisión de los principales documentos y requisitos necesarios para realizar legalmente una exportación de aguacate hacia Japón.
+
+## Objetivo
+
+Comprender de manera integral el proceso de **exportación del aguacate mexicano al mercado japonés**, desde su producción y preparación hasta el cumplimiento de los requisitos documentales y logísticos necesarios para su comercialización internacional.
